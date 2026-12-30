@@ -1,5 +1,7 @@
 # Lovable prompts for xnews
 
+> **Draft, not ready to use.** The ideas are still being worked out in [IDEAS.md](IDEAS.md). Update these prompts to match before pasting them into Lovable.
+
 Paste these into Lovable one at a time, in order. Check the preview after each one and fix anything wrong before moving on.
 
 | Step | What it does | What you need |
