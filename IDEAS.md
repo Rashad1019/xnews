@@ -11,7 +11,7 @@ Enter one to three topics and get the real news articles about them, each with a
 - **Real articles first.** Results are the actual articles from the news sites.
 - **Never just a link.** Each article shows a short summary of what it is about.
 - **"Sum it up" is optional.** Readers can ask for a longer summary in our own words, or go straight to the article.
-- **Lovable builds the app.** This repo holds the ideas and prompts, not app code.
+- **Lovable builds the app.** This repo holds the ideas, not app code.
 
 ## What a reader sees
 
@@ -35,4 +35,4 @@ Enter one to three topics and get the real news articles about them, each with a
 
 ## Next step
 
-When the ideas are settled, update the draft [Lovable prompts](LOVABLE_PROMPTS.md) to match.
+Keep brainstorming. Prompts for Lovable come later, once the ideas are settled.
