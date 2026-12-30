@@ -1,14 +1,16 @@
 # xnews
 
-**xnews** is an app that turns one, two, or three topics into an in-depth, source-linked news briefing or newsletter. It brings reporting from multiple outlets together to help readers understand what matters and where to learn more.
+**xnews** is a planned app that finds real news articles on one, two, or three topics. Each article comes with a short summary, and readers can ask for a longer one if they want it.
+
+> **Status:** Brainstorming. Nothing is built yet. See [IDEAS.md](IDEAS.md) for the current plan.
 
 ## How it works
 
-Readers choose up to three topics. xnews gathers relevant headlines and reporting from sources such as the Associated Press (AP), USA Today, and Business Insider, then organizes the coverage into a clear newsletter with links to the original sources. Relevant social media posts may also be included when they can be attributed and linked to an original, verifiable source.
+Readers choose up to three topics. xnews gathers relevant headlines and reporting from sources such as the Associated Press (AP), USA Today, and Business Insider, then shows the actual articles, each with a short summary and a link to the original on the news site. An optional "Sum it up" feature turns the coverage into a longer briefing in xnews's own words. Relevant social media posts may also be included when they can be attributed and linked to an original, verifiable source.
 
 ## Start with what the reader wants to know
 
-Each briefing should begin with the question behind the reader's interest: **What do they want to understand, and what is the shortest reliable path to understanding it?** Lead with a concise overview, then add the essential facts, context, and developments needed to make sense of the story. Organize related coverage around that goal rather than overwhelming readers with loosely connected headlines. Link to the original reporting for readers who want to explore further.
+Each "Sum it up" briefing should begin with the question behind the reader's interest: **What do they want to understand, and what is the shortest reliable path to understanding it?** Lead with a concise overview, then add the essential facts, context, and developments needed to make sense of the story. Organize related coverage around that goal rather than overwhelming readers with loosely connected headlines. Link to the original reporting for readers who want to explore further.
 
 ## Sourcing and access
 
@@ -20,4 +22,4 @@ Each briefing should begin with the question behind the reader's interest: **Wha
 
 ## Product direction
 
-Create concise but in-depth newsletters that make it easy to get oriented, understand the important context, and follow the reporting back to its sources. Accuracy, useful context, transparent attribution, and reader access should guide how xnews finds and presents news.
+Put the original articles first, and offer concise but in-depth briefings that make it easy to get oriented, understand the important context, and follow the reporting back to its sources. Accuracy, useful context, transparent attribution, and reader access should guide how xnews finds and presents news.
