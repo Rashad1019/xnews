@@ -1,20 +1,23 @@
 # xnews
 
-**xnews** is an app for turning one, two, or three topics into an in-depth, source-linked news briefing or newsletter.
+**xnews** is an app that turns one, two, or three topics into an in-depth, source-linked news briefing or newsletter. It brings reporting from multiple outlets together to help readers understand what matters and where to learn more.
 
-## What it does
+## How it works
 
-Give xnews a few topics, and it will gather relevant headlines and reporting from a variety of news sources. The goal is to help readers understand a story in context by bringing together coverage from outlets such as the Associated Press (AP), USA Today, and Business Insider, then organizing the results into a useful newsletter.
+Readers choose up to three topics. xnews gathers relevant headlines and reporting from sources such as the Associated Press (AP), USA Today, and Business Insider, then organizes the coverage into a clear newsletter with links to the original sources. Relevant social media posts may also be included when they can be attributed and linked to an original, verifiable source.
 
-Each item should link back to the original reporting so readers can open the source and read it themselves. Social media posts may also be included when relevant and attributable to a verifiable original source.
+## Start with what the reader wants to know
 
-## Reader-first sourcing
+Each briefing should begin with the question behind the reader's interest: **What do they want to understand, and what is the shortest reliable path to understanding it?** Lead with a concise overview, then add the essential facts, context, and developments needed to make sense of the story. Organize related coverage around that goal rather than overwhelming readers with loosely connected headlines. Link to the original reporting for readers who want to explore further.
 
-- Prioritize sources whose linked reporting is freely accessible; xnews should not hide source articles behind a paywall.
-- Clearly identify and link every source so readers can verify and explore the reporting.
-- Prefer accessible coverage when multiple sources report the same story. If an original source is paywalled, look for credible, freely accessible coverage of the same facts rather than presenting the paywalled article as readable.
-- Treat social posts as attributable references, not verified facts; link to the original post or supporting source.
+## Sourcing and access
+
+- Prefer credible reporting that readers can access freely. xnews should not put its newsletter or source links behind a paywall.
+- Clearly identify and link every source so readers can verify claims and read the original coverage.
+- Do not make a paywalled article the only path to essential information. When a source is not freely accessible, seek credible, accessible reporting on the same story and make source access clear.
+- Treat social media posts as attributable references, not verified facts on their own. Link to the original post and corroborating sources where available.
+- Summarize and synthesize reporting in xnews's own words instead of reproducing full articles.
 
 ## Product direction
 
-Build a concise but in-depth newsletter from multiple sources, with transparent citations and a direct path to the underlying articles. Source access, attribution, and reader trust are central to the experience.
+Create concise but in-depth newsletters that make it easy to get oriented, understand the important context, and follow the reporting back to its sources. Accuracy, useful context, transparent attribution, and reader access should guide how xnews finds and presents news.
